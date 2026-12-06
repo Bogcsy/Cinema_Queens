@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moziműsor</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link href="style.css" rel="stylesheet" >
+
+</head>
+
+<body class="bg-dark text-light">
+
+    <!-- Közös Navigációs sáv (Navbar) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-secondary">
+        <div class="container">
+            <a class="navbar-brand text-warning fw-bold" href="index.html">Cinema Queens</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Főoldal</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active text-warning" href="musor.html">Moziműsor</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="jegyvasarlas.html">Jegyvásárlás</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Fő tartalom: Műsorfüzet -->
+    <main class="container my-5">
+        <h1 class="text-center mb-4 text-warning">Aktuális Műsorunk</h1>
+        <p class="text-center text-secondary mb-5">Válassz az alábbi filmek és vetítési időpontok közül!</p>
+
+        <!-- Rácsrendszer (row és col-md-4) -->
+        <div class="row g-4">
+
+            <!-- 1. Film kártya -->
+            <div class="col-md-4">
+                <div class="card h-100 movie-card">
+                    <img src="./img/poszter1.webp" class="card-img-top" alt="1. film posztere">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h5 class="card-title mb-0">Az időutazó nagyi</h5>
+                            <span class="badge bg-danger">16</span>
+                        </div>
+                        <p class="card-text text-secondary small">
+                            Felejtsd el a kötögetést és a vasárnapi húslevest: itt a világ legbevállalósabb nagymamája!
+                            Egy felturbózott, repülő időgéppel a volán mögött – és egy konyhai lapáttal a kezében – vág
+                            neki a tér és az idő meghódításának. Legyen szó őskori dinoszauruszokról, futurisztikus
+                            romokról vagy éppen repülő krumplikról, Nagyi minden korszakban feltalálja magát, bár a
+                            térképpel néha meggyűlik a baja.
+                            Készülj fel egy fergeteges, nevetéssel teli családi kalandra, ahol semmi sem marad a helyén
+                            – főleg nem a történelem!
+                        </p>
+                        <div class="mt-auto">
+                            <p class="mb-2 fw-bold text-warning">Vetítési időpontok:</p>
+                            <div class="d-flex flex-wrap gap-2 mb-3">
+                                <span class="badge bg-secondary p-2">16:00</span>
+                                <span class="badge bg-secondary p-2">18:30</span>
+                                <span class="badge bg-secondary p-2">20:45</span>
+                            </div>
+                            <a href="jegyvasarlas.html" class="btn btn-warning w-100 fw-bold">Jegyvásárlás</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Film kártya -->
+            <div class="col-md-4">
+                <div class="card h-100 movie-card">
+                    <img src="./img/poszter2.webp" class="card-img-top" alt="2. film posztere">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h5 class="card-title mb-0">Űrsüti akció</h5>
+                            <span class="badge bg-success">6</span>
+                        </div>
+                        <p class="card-text text-secondary small">
+                            Mi történik, ha két lelkes asztronauta úgy dönt, hogy zéró gravitációban nyitja meg az
+                            univerzum legmenőbb pékségét? A válasz: csillag alakú, világító szupersütik, színes
+                            tésztakáosz és egy egész galaxisra kiterjedő édesség-lavina! Ebben a kozmikus konyhában a
+                            fánkok az ablakon túl lebegnek, a sütés pedig minden egyes alkalommal egy újabb csillagközi
+                            katasztrófával fenyeget.
+                            Kapcsold be a biztonsági övet, mert ebben a fergeteges űrkalandban a finomságok és a
+                            galaktikus zűrök is fénysebességgel érkeznek!
+                        </p>
+                        <div class="mt-auto">
+                            <p class="mb-2 fw-bold text-warning">Vetítési időpontok:</p>
+                            <div class="d-flex flex-wrap gap-2 mb-3">
+                                <span class="badge bg-secondary p-2">14:15</span>
+                                <span class="badge bg-secondary p-2">16:30</span>
+                                <span class="badge bg-secondary p-2">18:45</span>
+                            </div>
+                            <a href="jegyvasarlas.html" class="btn btn-warning w-100 fw-bold">Jegyvásárlás</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Film kártya -->
+            <div class="col-md-4">
+                <div class="card h-100 movie-card">
+                    <img src="./img/poszter3.webp" class="card-img-top" alt="3. film posztere">
+                    <div class="card-body d-flex flex-column">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h5 class="card-title mb-0">Kutyamentők a háztetőn</h5>
+                            <span class="badge bg-warning text-dark">12</span>
+                        </div>
+                        <p class="card-text text-secondary small">
+                            Budapest nyüzsgő utcái felett egy csapat talpraesett gyerek és hűséges kutyapajtásaik mindig
+                            készen állnak a bevetésre! Kötélen ereszkedve, távcsővel és megafonnal felszerelkezve járják
+                            a háztetőket és a sikátorokat, hogy egyetlen négylábú se maradjon bajban. Amikor felhangzik
+                            a segélykérő vakkantás, a kis csapat akcióba lendül, és bebizonyítja, hogy az igazi barátság
+                            és a csapatmunka minden akadályt legyőz.
+                            Készülj fel egy szívmelengető, izgalmakkal teli városi kalandra, ahol a legnagyobb hősök
+                            négy lábon járnak – vagy éppen a magasból érkeznek!
+                        </p>
+                        <div class="mt-auto">
+                            <p class="mb-2 fw-bold text-warning">Vetítési időpontok:</p>
+                            <div class="d-flex flex-wrap gap-2 mb-3">
+                                <span class="badge bg-secondary p-2">17:00</span>
+                                <span class="badge bg-secondary p-2">20:15</span>
+                            </div>
+                            <a href="jegyvasarlas.html" class="btn btn-warning w-100 fw-bold">Jegyvásárlás</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Közös Lábléc (Footer) -->
+    <footer class="bg-black text-center text-secondary py-4 mt-5 border-top border-secondary">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 Cinema Queens - Minden jog fenntartva.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+
+</html>
+
