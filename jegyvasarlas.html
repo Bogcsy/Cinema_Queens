@@ -80,7 +80,7 @@
             </div>
         </section>
 
-<!-- Jegyfoglaló űrlap -->
+        <!-- Jegyfoglaló űrlap -->
         <section class="mb-5">
             <h2 class="h3 text-warning mb-3">Online jegyfoglalás</h2>
             <div class="card bg-black text-light border-secondary p-4">
@@ -90,6 +90,10 @@
                         <div class="col-md-6">
                             <label for="filmValaszto" class="form-label text-warning">Film kiválasztása</label>
                             <select class="form-select bg-dark text-light border-secondary" id="filmValaszto" required>
+                                <option value="" selected disabled>Válassz filmet...</option>
+                                <option value="nagyi">Az időutazó nagyi (16)</option>
+                                <option value="ursuti">Űrsüti akció (6)</option>
+                                <option value="kutyamentok">Kutyamentők a háztetőn (12)</option>
                             </select>
                         </div>
 
@@ -97,6 +101,15 @@
                         <div class="col-md-3">
                             <label for="idopont" class="form-label text-warning">Időpont</label>
                             <select class="form-select bg-dark text-light border-secondary" id="idopont" required>
+                            <option value="" selected disabled>Válassz...</option>
+                                <option value="14:15">14:15</option>
+                                <option value="16:00">16:00</option>
+                                <option value="16:30">16:30</option>
+                                <option value="17:00">17:00</option>
+                                <option value="18:30">18:30</option>
+                                <option value="18:45">18:45</option>
+                                <option value="20:15">20:15</option>
+                                <option value="20:45">20:45</option>
                             </select>
                         </div>
 
