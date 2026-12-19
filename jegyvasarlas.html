@@ -101,7 +101,7 @@
                         <div class="col-md-3">
                             <label for="idopont" class="form-label text-warning">Időpont</label>
                             <select class="form-select bg-dark text-light border-secondary" id="idopont" required>
-                            <option value="" selected disabled>Válassz...</option>
+                                <option value="" selected disabled>Válassz...</option>
                                 <option value="14:15">14:15</option>
                                 <option value="16:00">16:00</option>
                                 <option value="16:30">16:30</option>
@@ -116,16 +116,22 @@
                         <!-- Darabszám -->
                         <div class="col-md-3">
                             <label for="darabszam" class="form-label text-warning">Darabszám</label>
+                            <input type="number" class="form-control bg-dark text-light border-secondary" id="darabszam"
+                                min="1" max="10" value="1" required>
                         </div>
 
                         <!-- Név -->
                         <div class="col-md-6">
                             <label for="nev" class="form-label text-warning">Teljes név</label>
+                            <input type="text" class="form-control bg-dark text-light border-secondary" id="nev"
+                                placeholder="Pl. Kis Anna" required>
                         </div>
 
                         <!-- E-mail cím -->
                         <div class="col-md-6">
                             <label for="email" class="form-label text-warning">E-mail cím</label>
+                            <input type="email" class="form-control bg-dark text-light border-secondary" id="email"
+                                placeholder="nev@pelda.hu" required>
                         </div>
 
                         <!-- Vásárlás gomb -->
