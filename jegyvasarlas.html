@@ -80,7 +80,46 @@
             </div>
         </section>
 
-        <!-- Ide jön a 3. lépés: Jegyfoglaló űrlap -->
+<!-- Jegyfoglaló űrlap -->
+        <section class="mb-5">
+            <h2 class="h3 text-warning mb-3">Online jegyfoglalás</h2>
+            <div class="card bg-black text-light border-secondary p-4">
+                <form id="jegyForm">
+                    <div class="row g-3">
+                        <!-- Film kiválasztása -->
+                        <div class="col-md-6">
+                            <label for="filmValaszto" class="form-label text-warning">Film kiválasztása</label>
+                            <select class="form-select bg-dark text-light border-secondary" id="filmValaszto" required>
+                            </select>
+                        </div>
+
+                        <!-- Időpont -->
+                        <div class="col-md-3">
+                            <label for="idopont" class="form-label text-warning">Időpont</label>
+                            <select class="form-select bg-dark text-light border-secondary" id="idopont" required>
+                            </select>
+                        </div>
+
+                        <!-- Darabszám -->
+                        <div class="col-md-3">
+                            <label for="darabszam" class="form-label text-warning">Darabszám</label>
+                        </div>
+
+                        <!-- Név -->
+                        <div class="col-md-6">
+                            <label for="nev" class="form-label text-warning">Teljes név</label>
+                        </div>
+
+                        <!-- E-mail cím -->
+                        <div class="col-md-6">
+                            <label for="email" class="form-label text-warning">E-mail cím</label>
+                        </div>
+
+                        <!-- Vásárlás gomb -->
+                    </div>
+                </form>
+            </div>
+        </section>
     </main>
     <!-- Közös Lábléc (Footer) -->
     <footer class="bg-black text-center text-secondary py-4 mt-5 border-top border-secondary">
